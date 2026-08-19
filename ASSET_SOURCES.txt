@@ -1,0 +1,18 @@
+ISG EPIC National Accounts - Asset Source Notes
+
+The SVG icons in site-assets/icons/ were renamed for production use from the SVG Repo files supplied for this page.
+The SVG files themselves identify SVG Repo in their embedded comments/metadata.
+
+Production names and original filenames:
+- icon-best-for.svg              <- bullseye-svgrepo-com.svg
+- icon-what-it-provides.svg      <- handshake-svgrepo-com (1).svg
+- icon-member-benefit.svg        <- bar-graph-svgrepo-com.svg
+- icon-how-to-participate.svg    <- person-svgrepo-com.svg
+- icon-about-members.svg         <- people-svgrepo-com.svg
+- icon-check.svg                 <- checkmark-circle-svgrepo-com.svg
+- icon-brochure.svg              <- paper-document-svgrepo-com.svg
+- icon-supplier-partners.svg     <- file-infomation-meeting-note-paper-svgrepo-com.svg
+- icon-enroll.svg                <- document-file-page-paper-quality-svgrepo-com.svg
+- icon-support.svg               <- headset-svgrepo-com.svg
+
+Before production launch, retain the exact download/source URL and license information from each SVG Repo download page in the project asset log.
